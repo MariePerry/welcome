@@ -500,6 +500,11 @@ footer .local a:hover{border-color:currentColor}
 .mag .colophon{background:radial-gradient(ellipse 60% 70% at 50% 45%,rgba(255,176,96,.20),transparent 70%),radial-gradient(ellipse 35% 40% at 80% 20%,rgba(236,110,150,.12),transparent 70%)}
 .mag .cover::before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:radial-gradient(ellipse 40% 50% at 92% 8%,rgba(255,190,120,.35),transparent 60%),radial-gradient(ellipse 30% 40% at 4% 96%,rgba(236,110,150,.22),transparent 60%);mix-blend-mode:screen}
 .livefilm{background:transparent}
+.spread .golink{display:inline-block;margin-top:26px;padding-bottom:4px;border-bottom:1px solid #d6a952;font:500 12px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#f1e7d3;text-decoration:none}
+.spread .golink:hover{color:#d6a952}
+.newsvc{position:absolute;z-index:3;left:50%;translate:-50% 0;top:clamp(150px,22vh,240px);padding:9px 16px;border:1px solid rgba(214,169,82,.55);border-radius:40px;background:rgba(20,18,20,.55);backdrop-filter:blur(6px);font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:#f4f1ea;text-decoration:none;white-space:nowrap}
+.newsvc:hover{border-color:#d6a952;color:#d6a952}
+@media (max-width:760px){.newsvc{top:122px;font-size:10px;letter-spacing:.12em;padding:8px 13px}}
 </style>
 </head>
 <body>
@@ -535,6 +540,7 @@ footer .local a:hover{border-color:currentColor}
       <span class="cap"><span class="label">Brands · Artists · Podcasts</span><span class="word">Commercial</span><span class="enter">Enter <span class="arr">→</span></span></span>
     </a>
     <p class="where">Denver · Aurora · Colorado · Europe</p>
+    <a class="newsvc" href="brand-launch"><span data-ru="Новое">New</span> · Brand &amp; Digital Launch <span class="arr">→</span></a>
   </div>
 
   <section id="personal" data-side="personal">
@@ -636,6 +642,9 @@ footer .local a:hover{border-color:currentColor}
     <article class="spread">
       <div class="pair mix"><img src="img/interior-lounge.jpg" alt="Bright lounge with a black leather sofa and two yellow armchairs" loading="lazy"><img src="img/realtor.jpg" alt="Real estate agent with short red hair in a black blazer, chin resting on her hand" loading="lazy"><img src="img/food-sorbet.jpg" alt="Lemon sorbet in a ribbed bowl beside a jar of lemonade" loading="lazy"><img src="img/food-steak.jpg" alt="Raw ribeye steak on dark marble with asparagus, tomatoes and olive oil" loading="lazy"><img src="img/interior-dining.jpg" alt="Open dining hall with pale wood tables, pendant lights and framed photos" loading="lazy"></div>
       <div class="wrap txt"><span class="no">[05]</span><div><span class="kicker">For Denver &amp; Aurora businesses</span><h3>Real estate &amp; restaurants</h3><p>Spaces and dishes photographed so people want to step inside: bright interiors and walkthrough tours for listings, menus and styled food for restaurants, plus personal reels for agents, chefs and owners on Instagram and YouTube.</p><ul><li>Listings &amp; interiors</li><li>Menu &amp; food styling</li><li>Agent, chef &amp; team portraits</li><li>Reels &amp; walkthrough video</li><li>Drone exteriors</li><li>Small-business packages</li></ul></div></div>
+    </article>
+    <article class="spread launch" id="brand-launch">
+      <div class="wrap txt"><span class="no">[06]</span><div><span class="kicker" data-ru="Новое · для малого бизнеса">New · for small businesses</span><h3 data-ru="Brand &amp; Digital Launch">Full-Service Brand &amp; Digital Launch</h3><p data-ru="Комплексная digital-упаковка бизнеса под ключ: бренд, сайт на двух языках, продвижение в Google, своя система счетов, Instagram, полиграфия, реклама и корпоративная почта. Последний запуск: автосервис Foreign Auto 5280 в Авроре, сайт на 46 страниц.">Everything a local business needs to look established, delivered as one launch: brand, bilingual website, Google presence, custom invoicing tools, Instagram, print, ads and business email. Latest launch: Foreign Auto 5280, an auto repair shop in Aurora, with a 46-page site.</p><ul><li data-ru="Бренд и бренд-кит">Brand &amp; brand kit</li><li data-ru="Сайт EN и RU">EN &amp; RU website</li><li data-ru="Google и Карты">Google &amp; Maps</li><li data-ru="Система счетов">Invoicing system</li><li data-ru="Instagram под ключ">Instagram setup</li><li data-ru="Печать и реклама">Print &amp; ads</li></ul><a class="golink" href="brand-launch" data-ru="Подробнее о пакете и кейсе →">See the package &amp; case study →</a></div></div>
     </article>
     <div class="colophon">
       <h3>/Process<sup>#4</sup></h3>
@@ -754,7 +763,7 @@ footer .local a:hover{border-color:currentColor}
   </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Marie Perry Studio · Denver, Colorado</span><nav class="local" aria-label="Local services"><a href="denver-family-photographer">Family photographer in Denver</a> · <a href="denver-wedding-photographer">Weddings in Denver &amp; Colorado</a> · <a href="denver-videographer">Denver videographer</a> · <a href="aurora-photographer">Photographer in Aurora</a> · <a href="ru/" lang="ru">Фотограф в Денвере по-русски</a></nav><span>Personal · Commercial · Creative production</span><span><a href="https://www.instagram.com/marieperry.art/" target="_blank" rel="noopener">Instagram</a> · <a href="privacy.html" data-ru="Конфиденциальность">Privacy</a> · <button type="button" class="linkish" data-consent-open data-ru="Настройки cookie">Cookie settings</button></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Marie Perry Studio · Denver, Colorado</span><nav class="local" aria-label="Local services"><a href="denver-family-photographer">Family photographer in Denver</a> · <a href="denver-wedding-photographer">Weddings in Denver &amp; Colorado</a> · <a href="denver-videographer">Denver videographer</a> · <a href="aurora-photographer">Photographer in Aurora</a> · <a href="brand-launch">Brand &amp; digital launch for small businesses</a> · <a href="ru/" lang="ru">Фотограф в Денвере по-русски</a></nav><span>Personal · Commercial · Creative production</span><span><a href="https://www.instagram.com/marieperry.art/" target="_blank" rel="noopener">Instagram</a> · <a href="privacy.html" data-ru="Конфиденциальность">Privacy</a> · <button type="button" class="linkish" data-consent-open data-ru="Настройки cookie">Cookie settings</button></span></div></footer>
 
 <div class="consent" id="consent" role="region" aria-label="Privacy choices" hidden>
   <p data-ru='Этот сайт не использует аналитику, рекламные пиксели и запись сессий. Единственное внешнее содержимое: видео с YouTube (Google), которое может сохранять cookie. Разрешить загрузку видео? Подробнее в <a href="privacy.html">Политике конфиденциальности</a>.'>This site uses no analytics, ad pixels or session recording. The only outside content is video from YouTube (Google), which may set cookies. Allow videos to load? Details in the <a href="privacy.html">Privacy Policy</a>.</p>
